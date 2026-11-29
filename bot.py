@@ -7,8 +7,8 @@ TOKEN = "9093842118:AAGFmyMWPxhEyh6_Mk9FRQF1I5Y1NfWzvQ4"
 ADMIN_ID = 8941423298
 ADMIN_USERNAME = "rdxewe"
 
-FREE_CHANNEL_LINK = "https://t.me/+RHgUD3P9XLczZmZl"
-PREMIUM_CHANNEL_LINK = "https://t.me/+UDp2VaMp4CxiNDA1"
+FREE_CHANNEL_LINK = "https://t.me/+XZTklhjjzc40ODU9"
+PREMIUM_CHANNEL_LINK = "https://t.me/+UTcWy-FbpwQxYzQ1"
 
 QR_FILE = "qr.png"
 USERS_FILE = "users.json"
